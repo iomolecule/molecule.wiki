@@ -33,10 +33,17 @@ The below diagram serves to illustrate this perspective of a 'System' which we c
 
 ![alt text](./domain-tree-system.png "Domain Tree perspective of a System")
 
-Like any 'inverted tree' , the domain tree view provides an abstract view of a system built on Molecule framework.
+The domain tree view provides an abstract view of a system built on Molecule framework.
 This form of decomposition of a software system provides the ability to 'grow' and evolve the software system overtime in both the horizontal and vertical dimensions.
 The Horizontal dimension represents the dimension of capability of the system as it grows and becomes bigger in term of domains covered.
 The Vertical dimension represents the dimension of capability of the system as it grows and becomes deeper in terms of sub-domains covered from it current state.
+
+### Example Domain Tree view of a fictional 'Accounting System'
+The below illustration provides a possible domain decomposition of a fictional 'Accounting System'.
+The '/' of the inverted tree represents the 'accounting' domain implicitly.
+
+![alt text](./accounting-system-domain-tree.png "Domain Tree perspective of an Accounting System")
+
 
 ## Molecule based System's Logical Architecture
 The below diagram illustrates the conceptual view of systems built using the molecule framework
